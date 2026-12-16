@@ -1,171 +1,163 @@
-CBSE CLASS 10 ENGLISH TEST - FIRST FLIGHT PROSE (CH 1-4)
-Total Questions: 21 | Total Marks: 21 x 1 = 21 | Max Time: 45 minutes (including extra buffer time - stable time limit for all students) | Blueprint: A Letter to God: 6, Nelson Mandela: Long Walk to Freedom: 5, Two Stories about Flying: 5, From the Diary of Anne Frank: 5
+CBSE CLASS 10 ENGLISH (CODE 184) TEST - FOOTPRINTS WITHOUT FEET (FIRST 4 LESSONS)
+Total Questions: 20 | Total Marks: 20 x 1 = 20 | Max Time: 30 minutes (including extra buffer time - stable time limit for all students) | Blueprint: A Triumph of Surgery: 5, The Thief's Story: 5, The Midnight Visitor: 5, A Question of Trust: 5
 Format Note: Curated strictly from NCERT textbooks, CBSE SQPs, PYQs, and trusted guides (no newly invented questions); options are shuffled; end of every question shows Category & How to answer.
 ==================================================================================
-Q1. [Trusted Guide [1/6]] Where was Lencho's house situated?
-    a) In a valley
-    b) Near the sea
-    c) At the bottom of a hill
-    d) At the top of a hill
-  --> Category Category 1(comprehension) | How to answer: Recall the opening setting of the story, locate the house on the crest of a low hill, match the exact phrase in the choices
-  --> Source: Trusted Guide - A Letter to God MCQs (Byju's / SuccessCDs)
+Q1. [Trusted Guide [1/5]] According to the narrator, Tricki's only real fault was:
+    a) laziness alone
+    b) aggression
+    c) greed
+    d) fearfulness
+  --> Category 2(medium) | How to answer: Recall Tricki's eating habits, identify his main weakness behind overeating, match with the text's description
+  --> Source: Trusted Guide (CBSE Class 10 MCQ Worksheet - A Triumph of Surgery)
 
-Q2. [Trusted Guide [2/6]] Why did Lencho become angry when he counted the money?
-    a) Lencho received forty pesos less than what he had demanded from God.
-    b) Lencho received hundred pesos less than what he had demanded from God.
-    c) Lencho received seventy pesos less than what he had demanded from God.
-    d) Lencho received thirty pesos less than what he had demanded from God.
-  --> Category Category 1(comprehension) | How to answer: Compare the 100 pesos Lencho asked for with the 70 pesos he received, calculate the missing amount, pick the matching option
-  --> Source: Trusted Guide - A Letter to God MCQs (Byju's / SuccessCDs)
+Q2. [Trusted Guide [2/5]] What did Mrs Pumphrey think was Tricki's problem?
+    a) diarrhoea
+    b) malnutrition
+    c) allergies
+    d) all of the above
+  --> Category 1(comprehension) | How to answer: Check Mrs Pumphrey's belief about Tricki's weakness, confirm her reasoning from over-pampering, select the matching option
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - A Triumph of Surgery)
 
-Q3. [Trusted Guide [3/6]] Lencho compared the quantum of damage to his crop with what?
-    a) Attack by crows
-    b) Attack by rats
-    c) Plague of locusts
-    d) Drought in the valley
-  --> Category Category 2(medium) | How to answer: Recall Lencho's post-hailstorm remark about his cornfield, identify the comparison he draws, select the matching option
-  --> Source: Trusted Guide - A Letter to God MCQs (Scribd / SuccessCDs)
+Q3. [Trusted Guide [3/5]] For how many days at the surgery was Tricki given no food, only plenty of water?
+    a) 5
+    b) 2
+    c) 1
+    d) 3
+  --> Category 1(comprehension) | How to answer: Recall Mr Herriot's initial recovery step at the surgery, identify the exact number of fasting days, pick the choice
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - A Triumph of Surgery)
 
-Q4. [Trusted Guide [4/6]] Why was Lencho not surprised on seeing the money in the envelope?
-    a) He was too sad to acknowledge it.
-    b) He was an ungrateful man.
-    c) He had unwavering faith in God.
-    d) He expected the postmaster to pay him.
-  --> Category Category 2(medium) | How to answer: Infer Lencho's reaction from his absolute certainty that God would answer, link to his core character trait, choose the matching option
-  --> Source: Trusted Guide - A Letter to God MCQs (SuccessCDs)
+Q4. [Trusted Guide [4/5]] "In two weeks he had been transformed into a lithe, hard-musled animal." What is the meaning of the word "lithe"?
+    a) misbehaving
+    b) graceful
+    c) dirty
+    d) rude
+  --> Category 5(grammar/usage) | How to answer: Read the context of Tricki's physical recovery, infer agility and suppleness, choose the closest meaning
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - A Triumph of Surgery)
 
-Q5. [Trusted Guide [5/6]] What is the irony in the ending of the story "A Letter to God"?
-    a) Lencho was sad after the hailstorm even though he was the one waiting for a shower.
-    b) Lencho blamed the post office employees who in fact helped him.
-    c) Postmaster laughed at Lencho but still helped arrange money for him.
-    d) There is no irony in the story.
-  --> Category Category 3(hard) | How to answer: Contrast what actually happened with what Lencho believed occurred, spot the reversal between helper and accused, pick the matching option
-  --> Source: Trusted Guide - A Letter to God MCQs (SuccessCDs)
+Q5. [Trusted Guide [5/5]] Why was Mr Herriot tempted to keep Tricki as a permanent guest?
+    a) he thought Mrs Pumphrey would not take good care of Tricki
+    b) because he loved Tricki
+    c) none of the above
+    d) they would lose all luxuries like eggs, wine and brandy
+  --> Category 4(HOTS) | How to answer: Consider the household benefits arriving for Tricki, evaluate Mr Herriot's humorous motive, select the best reason
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - A Triumph of Surgery)
 
-Q6. [Trusted Guide [6/6]] Why did the postmaster decide to collect money and reply to Lencho's letter?
-    a) He wanted to retain the farmer's faith in God.
-    b) He had also suffered similarly in the past and could understand the farmer's plight.
-    c) He was a philanthropist who worked for the cause of the poor.
-    d) He wanted to test whether Lencho would thank him.
-  --> Category Category 4(HOTS) | How to answer: Examine the postmaster's motive after reading the letter, identify his goal of preserving Lencho's faith, select the matching option
-  --> Source: Trusted Guide - A Letter to God MCQs (SuccessCDs)
+Q6. [Trusted Guide [1/5]] How often did the narrator change his name?
+    a) every month
+    b) every day
+    c) every week
+    d) every year
+  --> Category 1(comprehension) | How to answer: Recall the narrator's routine for staying ahead of trouble, check his name-changing frequency, pick the answer
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Thief's Story)
 
-Q7. [Trusted Guide [1/5]] Where did the inauguration ceremony take place in "Nelson Mandela: Long Walk to Freedom"?
-    a) Cape Town Hall
-    b) Johannesburg Stadium
-    c) Union Buildings amphitheatre
-    d) Durban Square
-  --> Category Category 1(comprehension) | How to answer: Recall the venue in Pretoria where the democratic government ceremony was held, verify the exact name, choose the matching option
-  --> Source: Trusted Guide - Nelson Mandela: Long Walk to Freedom MCQs (eVidyarthi)
+Q7. [Trusted Guide [2/5]] What name did the narrator tell Anil?
+    a) Anil Singh
+    b) Hari Lal
+    c) Hari Singh
+    d) Anil Lal
+  --> Category 1(comprehension) | How to answer: Remember the introduction scene between the boy and Anil, identify the alias used, select the correct name
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Thief's Story)
 
-Q8. [Trusted Guide [2/5]] How many deputy presidents were sworn in during the inauguration ceremony?
-    a) Three
-    b) Two
-    c) One
-    d) Four
-  --> Category Category 1(comprehension) | How to answer: Recall the post-apartheid leadership structure described at the inauguration, count the deputy presidents sworn in, select the matching option
-  --> Source: Trusted Guide - Nelson Mandela: Long Walk to Freedom MCQs (SuccessCDs)
+Q8. [Trusted Guide [3/5]] What did Anil promise to teach the narrator?
+    a) write his name
+    b) cook
+    c) write full sentences
+    d) all of the above
+  --> Category 1(comprehension) | How to answer: Recall Anil's encouragement regarding education, note the progression from name to sentences, choose the option
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Thief's Story)
 
-Q9. [Trusted Guide [3/5]] How does Nelson Mandela define the meaning of courage?
-    a) Absence of fear
-    b) Triumph over love
-    c) Triumph over selfishness
-    d) Triumph over fear
-  --> Category Category 2(medium) | How to answer: Recall Mandela's distinction between not feeling fear and overcoming it, pick the exact definition he gives, match to the option
-  --> Source: Trusted Guide - Nelson Mandela: Long Walk to Freedom MCQs (SuccessCDs / Filo)
+Q9. [Trusted Guide [4/5]] What takes all the pleasure out of work, according to the narrator?
+    a) robbing a greedy man
+    b) robbing a careless man
+    c) when someone doesn't notice they've been robbed
+    d) both b and c
+  --> Category 2(medium) | How to answer: Reflect on the thief's philosophy of theft, check what makes a robbery feel dull, match with the choices
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Thief's Story)
 
-Q10. [Trusted Guide [4/5]] What unintended effect did decades of oppression and brutality have, according to Mandela?
-     a) Created men of extraordinary courage, wisdom and generosity
-     b) Destroyed all hope of unity in South Africa
-     c) Ended political participation for all citizens
-     d) Forced all international leaders to boycott the country
-   --> Category Category 3(hard) | How to answer: Trace Mandela's argument on how extreme hardship shapes human character, identify the positive outcome he highlights, choose the matching option
-   --> Source: Trusted Guide - Nelson Mandela: Long Walk to Freedom MCQs (SuccessCDs)
+Q10. [Trusted Guide [5/5]] Why does Hari return the money?
+    a) he was worried about how Anil would feel
+    b) he wanted to learn to write
+    c) he felt bad
+    d) none of the above
+  --> Category 3(hard) | How to answer: Weigh Hari's realization about education and trust at the station, identify his main motivation to return, pick the option
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Thief's Story)
 
-Q11. [Trusted Guide [5/5]] Who, according to Mandela, is not free?
-     a) The oppressed only
-     b) Both the oppressed and the oppressor
-     c) The oppressor only
-     d) Neither the oppressed nor the oppressor
-   --> Category Category 4(HOTS) | How to answer: Evaluate Mandela's view that taking another's freedom imprisons the taker in hatred, check both sides of the relationship, pick the matching option
-   --> Source: Trusted Guide - Nelson Mandela: Long Walk to Freedom MCQs (SuccessCDs / Filo)
+Q11. [Trusted Guide [1/5]] Where was Ausable's room situated in the hotel?
+    a) on the first floor
+    b) on the ground floor
+    c) on the sixth and top floor
+    d) on the second floor
+  --> Category 1(comprehension) | How to answer: Recall the setting of the French hotel in the story, locate Ausable's floor level, select the option
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Midnight Visitor)
 
-Q12. [Trusted Guide [1/5]] Why was the young seagull afraid to fly?
-     a) He was afraid his wings would not support him.
-     b) He was afraid of his parents' punishment.
-     c) He had already hurt his wing earlier.
-     d) He disliked the sea below the cliff.
-   --> Category Category 1(comprehension) | How to answer: Recall why the young seagull held back at the ledge in "His First Flight", match his main fear, choose the correct option
-   --> Source: Trusted Guide - Two Stories about Flying MCQs (SuccessCDs)
+Q12. [Trusted Guide [2/5]] Why did Max enter Ausable's room?
+    a) to snatch an important report
+    b) to meet Ausable
+    c) to give information to Ausable
+    d) to spend the night
+  --> Category 1(comprehension) | How to answer: Identify Max's mission as a rival agent, recall what document he was after, choose the correct answer
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Midnight Visitor)
 
-Q13. [Trusted Guide [2/5]] Which of the pilot's instruments stopped working first during the storm in "The Black Aeroplane"?
-     a) Radio
-     b) Fuel gauge
-     c) Compass
-     d) Altimeter
-   --> Category Category 1(comprehension) | How to answer: Trace the sequence of instrument failures inside the dark storm clouds, identify what failed first, select the matching option
-   --> Source: Trusted Guide - Two Stories about Flying MCQs (SuccessCDs / StudiesToday)
+Q13. [Trusted Guide [3/5]] Ausable gets only "a prosaic telephone call". What does "prosaic" mean?
+    a) Ordinary
+    b) Secret
+    c) Urgent
+    d) Frightening
+  --> Category 5(grammar/usage) | How to answer: Recall the vocabulary gloss from the chapter, match "prosaic" with its everyday meaning, select the option
+  --> Source: Trusted Guide (XamBaaz Class 10 MCQs - The Midnight Visitor)
 
-Q14. [Trusted Guide [3/5]] Why didn't the pilot turn the aeroplane back towards Paris when he saw the storm clouds?
-     a) He wanted to go on a holiday.
-     b) He did not like Paris.
-     c) He did not want to miss the breakfast.
-     d) Paris Control ordered him to continue.
-   --> Category Category 2(medium) | How to answer: Identify what motivated the pilot to fly straight into the storm clouds, match his personal reason, choose the matching option
-   --> Source: Trusted Guide - Two Stories about Flying MCQs (SuccessCDs / StudiesToday)
+Q14. [Trusted Guide [4/5]] Where did Max jump through the window?
+    a) balcony
+    b) the roof of the other room
+    c) inside the other room
+    d) office of the hotel
+  --> Category 2(medium) | How to answer: Trace Ausable's fabricated balcony story, follow Max's desperate jump to escape the knock, choose the option
+  --> Source: Trusted Guide (CBSE Class 10 MCQs - The Midnight Visitor)
 
-Q15. [Trusted Guide [4/5]] The line "he completely forgot that he had not always been able to fly" implies what about the young seagull?
-     a) Desire of the young gull to leave his fears behind
-     b) Naturalness of the act of flying for the young gull
-     c) Satisfaction and joy of flying together as a family
-     d) Great confidence the young gull had in his skills
-   --> Category Category 3(hard) | How to answer: Read the phrase closely to see how flight becomes effortless once begun, connect to instinct and ease, pick the matching option
-   --> Source: Trusted Guide - Two Stories about Flying MCQs (Byju's / SuccessCDs)
+Q15. [Trusted Guide [5/5]] Assertion (A): Ausable was expecting Henry, the waiter, that night. Reason (R): Ausable had an appointment at twelve-thirty about an important report.
+    a) Both A and R are true but R is not the correct explanation of A
+    b) Both A and R are true and R is the correct explanation of A
+    c) A is true but R is false
+    d) A is false but R is true
+  --> Category 6(assertion-reason) | How to answer: Check truth of Assertion A about Henry, check truth of Reason R about the report, judge whether R explains A
+  --> Source: Trusted Guide (XamBaaz Class 10 MCQs - The Midnight Visitor)
 
-Q16. [Trusted Guide [5/5]] Which of the following represents the most immediate threat to the narrator's safety at the end of his storm flight in "The Black Aeroplane"?
-     a) The old rattling Dakota aeroplane
-     b) Being lost due to non-functioning equipment
-     c) The depletion of fuel in the last fuel tank
-     d) The black mountain-like storm cloud
-   --> Category Category 4(HOTS) | How to answer: Assess the danger right before landing when the pilot spots the other plane, note the fuel warning, choose the matching option
-   --> Source: Trusted Guide - Two Stories about Flying MCQs (Byju's)
+Q16. [Trusted Guide [1/5]] Why does Horace Danby steal every year?
+    a) to buy rare and expensive books
+    b) to impress friends
+    c) to buy a house
+    d) to live a luxurious life
+  --> Category 1(comprehension) | How to answer: Recall Horace Danby's annual burglary habit, connect it to his personal passion, pick the matching option
+  --> Source: Trusted Guide (Tiwari Academy Class 10 MCQs - A Question of Trust)
 
-Q17. [Trusted Guide [1/5]] Why does Anne Frank want to keep a diary?
-     a) She wants to publish a school magazine.
-     b) She has no close friends to confide in.
-     c) Her teacher asked her to write daily.
-     d) She dislikes talking to her family.
-   --> Category Category 1(comprehension) | How to answer: Recall Anne's reason for starting her diary on her thirteenth birthday, match her social situation, choose the matching option
-   --> Source: Trusted Guide - From the Diary of Anne Frank MCQs (SuccessCDs)
+Q17. [Trusted Guide [2/5]] What ailment does Horace Danby suffer from?
+    a) Headaches
+    b) Hay fever
+    c) Asthma
+    d) Allergies to dust only
+  --> Category 1(comprehension) | How to answer: Recall what happens to Horace around flowers at Shotover Grange, name his condition, select the option
+  --> Source: Trusted Guide (Tiwari Academy Class 10 MCQs - A Question of Trust)
 
-Q18. [Trusted Guide [2/5]] What does the expression "Quaking in its boots" mean?
-     a) Walking very slowly
-     b) Feeling nervous
-     c) Feeling angry
-     d) Running away quickly
-   --> Category Category 2(medium) | How to answer: Recall the idiom used in the chapter for students awaiting the teachers' meeting, identify the emotion conveyed, select the matching option
-   --> Source: Trusted Guide - From the Diary of Anne Frank MCQs (SuccessCDs)
+Q18. [Trusted Guide [3/5]] How is Horace finally caught?
+    a) By the real lady of the house
+    b) Through a hidden camera
+    c) Because of his fingerprints
+    d) By the police during another theft
+  --> Category 2(medium) | How to answer: Recall Horace's mistake of taking off his gloves to open the safe, trace how police linked him to the crime, pick the option
+  --> Source: Trusted Guide (Tiwari Academy Class 10 MCQs - A Question of Trust)
 
-Q19. [Trusted Guide [3/5]] "Paper has more patience than people." What does this statement imply in the context of the chapter?
-     a) Anne believed in the power of writing more than speaking to people.
-     b) Anne felt that she could pour her heart out on paper without any hindrance.
-     c) Anne had more faith in sharing her thoughts and feelings with paper.
-     d) Anne felt that she could share her feelings openly on paper.
-   --> Category Category 3(hard) | How to answer: Analyze why Anne contrasts paper with people when keeping secrets, focus on unhurried listening without interruption, choose the matching option
-   --> Source: Trusted Guide - From the Diary of Anne Frank MCQs (Byju's)
+Q19. [Trusted Guide [4/5]] What does the real lady of the house say when asked about Horace's story?
+    a) Admits to knowing Horace
+    b) Calls it nonsense
+    c) Confirms the woman's request
+    d) Says she lost the jewels herself
+  --> Category 3(hard) | How to answer: Recall the aftermath when the real owner's wife is questioned, note her reaction to the "owner's wife" claim, select the option
+  --> Source: Trusted Guide (Tiwari Academy Class 10 MCQs - A Question of Trust)
 
-Q20. [Trusted Guide [4/5]] Why do you think Mr Keesing chose the title "An Incorrigible Chatterbox" for Anne's second essay?
-     a) He expected Anne to express her inability to elaborate on such a topic.
-     b) He expected that this would embarrass Anne and check her indiscipline.
-     c) He expected her to apologise and not repeat her talkative behaviour.
-     d) He expected Anne to explore her creative writing skills.
-   --> Category Category 4(HOTS) | How to answer: Look at Mr Keesing's purpose in escalating the essay topic after Anne kept talking, identify his disciplinary intent, select the matching option
-   --> Source: Trusted Guide - From the Diary of Anne Frank MCQs (Byju's)
-
-Q21. [Trusted Guide [5/5]] How did Anne justify her being talkative in her first essay?
-     a) She argued that she had inherited the trait from her mother and could not do much about it.
-     b) She argued that the classroom was too noisy for anyone to stay quiet.
-     c) She argued that talking helped her understand mathematics better.
-     d) She argued that her classmates forced her to speak during lessons.
-   --> Category Category 2(medium) | How to answer: Recall the main argument Anne presented on "A Chatterbox", link it to her mother and inherited traits, pick the matching option
-   --> Source: Trusted Guide - From the Diary of Anne Frank MCQs (SuccessCDs / Byju's)
+Q20. [Trusted Guide [5/5]] What main theme does the story illustrate?
+    a) Money buys happiness
+    b) Family loyalty
+    c) Crime always pays
+    d) Honour among thieves can be deceptive
+  --> Category 4(HOTS) | How to answer: Evaluate Horace's misplaced trust in the woman in red, connect to the central irony of the plot, choose the theme
+  --> Source: Trusted Guide (Tiwari Academy Class 10 MCQs - A Question of Trust)
