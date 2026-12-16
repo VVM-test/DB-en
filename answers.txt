@@ -1,26 +1,25 @@
-ANSWER KEY: CBSE CLASS 10 ENGLISH (184) 2026-27 TEST (MODALS, CONCORD, LITERATURE)
+ANSWER KEY - CBSE CLASS 10 ENGLISH TEST (FIRST FLIGHT PROSE CH 1-4)
 Format: question_number => option
 ==================================================================================
 ANSWER KEY:
 ----------------------------------------------------------------------------------
-1 => b   2 => d   3 => d   4 => b   5 => c   6 => b   7 => a   8 => c   9 => a   10 => c
-11 => c  12 => d  13 => b  14 => d  15 => d  16 => c  17 => b  18 => c  19 => c  20 => a
+1 => d   2 => c   3 => c   4 => c   5 => b   6 => a   7 => c
+8 => b   9 => d   10 => a  11 => b  12 => a  13 => c  14 => c
+15 => b  16 => c  17 => b  18 => b  19 => b  20 => b  21 => a
 ==================================================================================
-Maximum Time for All 20 Questions: 1 hour 10 minutes (1 hour + 10 minutes extra buffer time - stable time limit for all students)
+Maximum Time for All 21 Questions: 45 minutes (includes extra buffer time - stable time limit for all students)
 
 CATEGORY & SKILL SUMMARY:
-  - Category 1(comprehension): 7 questions
-  - Category 2(medium): 3 questions
-  - Category 3(hard): 2 questions
-  - Category 4(HOTS): 1 question
-  - Category 5(grammar/usage): 6 questions
-  - Category 6(assertion-reason): 1 question
+  - Category 1(comprehension): 6 questions
+  - Category 2(medium): 5 questions
+  - Category 3(hard): 4 questions
+  - Category 4(HOTS): 6 questions
 
 SOURCE BREAKDOWN:
-  - Trusted Guide: 20 questions
+  - Trusted Guide: 21 questions
 
 EXAM STRATEGY:
-1. Lock in direct recall questions (Category 1) and grammar rules (Category 5) first by checking subject number, modal nuance, and exact text facts before second-guessing.
-2. For inference, literary device, and HOTS questions (Categories 2, 3, 4), re-read the exact situational clue—such as Mr Keesing's amusement, the speaker's restraint in 'The Ball Poem', or Amanda's contrast between quiet freedom and nagging—rather than picking surface words.
-3. For Assertion-Reason items (Category 6), evaluate Assertion (A) and Reason (R) independently for factual truth first, then verify whether Reason (R) directly explains why Assertion (A) happened.
-4. Keep every syllabus item strictly aligned to the 2026-27 CBSE Class 10 English (184) curriculum and use your buffer time at the end to review shuffled option letters and skipped items.
+  1. Anchor factual details first: Lock in exact names, places, and sequences—such as Lencho's 100 vs. 70 pesos, the Union Buildings amphitheatre, the compass failing before the radio, and Anne's reason for keeping a diary—before moving to inference items.
+  2. Separate literal events from irony and HOTS intent: In "A Letter to God" and "The Black Aeroplane", re-read the exact question wording so you do not confuse what a character believes with what actually happens in the text.
+  3. Watch qualifying words in analytical MCQs: For "Nelson Mandela: Long Walk to Freedom" and "From the Diary of Anne Frank", compare choices carefully for completeness and exact authorial or character purpose (such as "both the oppressed and the oppressor" or why Mr Keesing assigned a stricter essay title).
+  4. Use buffer time for second-pass verification: Re-check every question where you hesitated during your first pass and confirm that no option was mis-marked on your answer sheet.
