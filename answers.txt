@@ -1,23 +1,37 @@
-ANSWER KEY - CBSE CLASS 10 ENGLISH (CODE 184) TEST - FOOTPRINTS WITHOUT FEET (FIRST 4 LESSONS)
+ANSWER KEY - FIRST FLIGHT: A LETTER TO GOD
 Format: question_number => option
 ==================================================================================
 ANSWER KEY:
 ----------------------------------------------------------------------------------
-1 => c   2 => b   3 => b   4 => b   5 => d   6 => a   7 => c   8 => c   9 => d  10 => b
-11 => c  12 => a  13 => a  14 => a  15 => a  16 => a  17 => b  18 => c  19 => b  20 => d
+1 => b    2 => d    3 => c    4 => b    5 => a    6 => c    7 => b    8 => b
+9 => a   10 => a   11 => b   12 => d   13 => d   14 => d   15 => c   16 => d
+17 => b  18 => a   19 => a   20 => c   21 => c   22 => a   23 => d   24 => c
+25 => c  26 => b   27 => a   28 => c   29 => a   30 => a   31 => b   32 => a
+33 => b  34 => d   35 => a   36 => c   37 => b   38 => d   39 => c   40 => d
+41 => d  42 => d*  43 => b   44 => a   45 => b   46 => b   47 => a   48 => a
+49 => c  50 => d   51 => c   52 => c   53 => d   54 => d   55 => d   56 => c
+57 => d  58 => b   59 => a   60 => d   61 => a   62 => b   63 => c   64 => c
+65 => d  66 => c   67 => b   68 => b   69 => c   70 => d   71 => b   72 => a
+73 => c  74 => a   75 => b   76 => c   77 => d   78 => c   79 => d   80 => c
+81 => b  82 => d   83 => a   84 => b   85 => a   86 => a   87 => b   88 => d
+89 => a
 ==================================================================================
-Maximum Time for All 20 Questions: 30 minutes (includes extra buffer time - stable time limit for all students)
+*Note on Q42: The source PDF answer key lists 'A' (Forty pesos), which is a typo. Since Lencho requested 100 pesos and received 70 pesos, 30 pesos were missing ('d').
+
+Maximum Time for All 89 Questions: 110 Minutes (includes extra buffer time - stable time limit for all students)
+
 CATEGORY & SKILL SUMMARY:
-  - Category 1(comprehension): 9 questions
-  - Category 2(medium): 3 questions
-  - Category 3(hard): 2 questions
-  - Category 4(HOTS): 2 questions
-  - Category 5(grammar/usage): 2 questions
-  - Category 6(assertion-reason): 2 questions
+    - Category 1(comprehension): 40 questions
+    - Category 2(medium): 31 questions
+    - Category 3(hard): 12 questions
+    - Category 4(HOTS): 5 questions
+    - Category 5(grammar/usage): 1 questions
+
 SOURCE BREAKDOWN:
-  - Trusted Guide: 20 questions
+    - Trusted Guide: 89 questions
+
 EXAM STRATEGY:
-  1. Start with direct comprehension items (Q1-Q3, Q6-Q8, Q11-Q12, Q16-Q17) to lock in quick marks and build momentum early.
-  2. Read Assertion-Reason items (such as Q15) in two separate checks: first verify whether Assertion (A) and Reason (R) are individually factual, then test whether R actually explains A.
-  3. Watch out for character irony and plot twists across all four stories-such as why no surgery cured Tricki, why Hari Singh returned, why Ausable invented a non-existent balcony, and why Horace Danby was outsmarted.
-  4. Use the extra buffer time within the 30-minute limit to re-check vocabulary choices and subtle plot-detail questions before finishing.
+    1. Lock down exact factual details from "A Letter to God" (e.g., 100 pesos requested, 70 pesos collected, hailstorm lasting one hour, crest of a low hill, following Sunday at daybreak).
+    2. Master the distinction between literal events and figurative descriptions ("new coins", "frozen pearls", "covered with salt").
+    3. Pay close attention to negative stems ("NOT true") and character attribution ("who handed the letter" vs. "who watched from the office").
+    4. For theme and HOTS items, always frame the ending around situational irony: the post office staff donated the money, yet Lencho accused them of stealing the missing 30 pesos.
