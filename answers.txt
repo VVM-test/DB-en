@@ -1,37 +1,25 @@
-ANSWER KEY - FIRST FLIGHT: A LETTER TO GOD
+ANSWER KEY - FIRST FLIGHT: TWO STORIES ABOUT FLYING (CBSE CLASS 10 ENGLISH, CODE 184)
 Format: question_number => option
 ==================================================================================
 ANSWER KEY:
 ----------------------------------------------------------------------------------
-1 => b    2 => d    3 => c    4 => b    5 => a    6 => c    7 => b    8 => b
-9 => a   10 => a   11 => b   12 => d   13 => d   14 => d   15 => c   16 => d
-17 => b  18 => a   19 => a   20 => c   21 => c   22 => a   23 => d   24 => c
-25 => c  26 => b   27 => a   28 => c   29 => a   30 => a   31 => b   32 => a
-33 => b  34 => d   35 => a   36 => c   37 => b   38 => d   39 => c   40 => d
-41 => d  42 => d*  43 => b   44 => a   45 => b   46 => b   47 => a   48 => a
-49 => c  50 => d   51 => c   52 => c   53 => d   54 => d   55 => d   56 => c
-57 => d  58 => b   59 => a   60 => d   61 => a   62 => b   63 => c   64 => c
-65 => d  66 => c   67 => b   68 => b   69 => c   70 => d   71 => b   72 => a
-73 => c  74 => a   75 => b   76 => c   77 => d   78 => c   79 => d   80 => c
-81 => b  82 => d   83 => a   84 => b   85 => a   86 => a   87 => b   88 => d
-89 => a
+1 => c  2 => c  3 => b  4 => d  5 => b  6 => c  7 => b  8 => c  9 => a  10 => c
+11 => c 12 => a 13 => c 14 => c 15 => b 16 => c 17 => c 18 => a 19 => b 20 => a
 ==================================================================================
-*Note on Q42: The source PDF answer key lists 'A' (Forty pesos), which is a typo. Since Lencho requested 100 pesos and received 70 pesos, 30 pesos were missing ('d').
-
-Maximum Time for All 89 Questions: 110 Minutes (includes extra buffer time - stable time limit for all students)
-
+Maximum Time for All 20 Questions: 35 minutes (includes extra buffer time - stable time limit for all students)
 CATEGORY & SKILL SUMMARY:
-    - Category 1(comprehension): 40 questions
-    - Category 2(medium): 31 questions
-    - Category 3(hard): 12 questions
-    - Category 4(HOTS): 5 questions
-    - Category 5(grammar/usage): 1 questions
-
+  - Category 1(comprehension): 6 questions
+  - Category 2(medium): 7 questions
+  - Category 3(hard): 2 questions
+  - Category 4(HOTS): 2 questions
+  - Category 5(grammar/usage): 2 questions
+  - Category 6(assertion-reason): 0 questions
 SOURCE BREAKDOWN:
-    - Trusted Guide: 89 questions
-
+  - CBSE SQP: 7 questions
+  - Trusted Guide: 13 questions
+  - NCERT Text: 0 questions
+  - PYQ: 0 questions
 EXAM STRATEGY:
-    1. Lock down exact factual details from "A Letter to God" (e.g., 100 pesos requested, 70 pesos collected, hailstorm lasting one hour, crest of a low hill, following Sunday at daybreak).
-    2. Master the distinction between literal events and figurative descriptions ("new coins", "frozen pearls", "covered with salt").
-    3. Pay close attention to negative stems ("NOT true") and character attribution ("who handed the letter" vs. "who watched from the office").
-    4. For theme and HOTS items, always frame the ending around situational irony: the post office staff donated the money, yet Lencho accused them of stealing the missing 30 pesos.
+  1. Split your pass mentally by story (Q1-Q10 on His First Flight, Q11-Q20 on The Black Aeroplane) so details like the cliffside ledge vs. cockpit instruments stay anchored.
+  2. For inference and HOTS items (Q8, Q10, Q19, Q20), anchor your choice on exact textual cues—such as radar evidence at the control tower—rather than assumptions.
+  3. Use the buffer minutes at the end to verify literal recall stems (author, aircraft model, distance, and instrument order) before locking in your final key.
