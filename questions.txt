@@ -1,163 +1,483 @@
-CBSE CLASS 10 ENGLISH (CODE 184) TEST - FIRST FLIGHT: TWO STORIES ABOUT FLYING
-Total Questions: 20 | Total Marks: 20 x 1 = 20 | Max Time: 35 minutes (including extra buffer time - stable time limit for all students) | Blueprint: His First Flight: 10, The Black Aeroplane: 10
+CBSE CLASS 10 ENGLISH (CODE 184) TEST - FIRST FLIGHT: DUST OF SNOW
+Total Questions: 60 | Total Marks: 60 x 1 = 60 | Max Time: 90 minutes (including extra buffer time - stable time limit for all students) | Blueprint: Poem Content & Themes: 28, Poetic Devices & Literary Techniques: 32
 Format Note: Curated strictly from NCERT textbooks, CBSE SQPs, PYQs, and trusted guides (no newly invented questions); options are shuffled; end of every question shows Category & How to answer.
 ==================================================================================
-Q1. [Trusted Guide [1/10]] Who is the author of "His First Flight"?
-    a) Gavin Maxwell
-    b) Anton Chekhov
-    c) Liam O'Flaherty
-    d) Robert Frost
-  --> Category 1(comprehension) | How to answer: Recall the author attribution, eliminate mismatched writers, verify the title
-  --> Source: Trusted Guide (SuccessCDs / Scribd - Two Stories about Flying, His First Flight)
+Q1. [Trusted Guide [1/60]] Who wrote "Dust of Snow"?
+    a) W.B. Yeats
+    b) John Keats
+    c) Robert Frost
+    d) William Blake
+  --> Category 1(comprehension) | How to answer: Recall the poet attribution, eliminate mismatched writers, verify the title
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q2. [Trusted Guide [2/10]] The seagull's parents were teaching his siblings ________
-    a) To skim the waves
-    b) To dive for fish
-    c) All of the above
-    d) To perfect the art of flying
-  --> Category 1(comprehension) | How to answer: Check the cliffside training details, spot inclusive choices, select the complete answer
-  --> Source: Trusted Guide (Scribd - His First Flight MCQs)
+Q2. [Trusted Guide [2/60]] Which bird appears in the poem?
+    a) Crow
+    b) Sparrow
+    c) Robin
+    d) Eagle
+  --> Category 1(comprehension) | How to answer: Recall the bird in the opening stanza, rule out other birds, confirm the crow
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q3. [Trusted Guide [3/10]] Why was the young seagull afraid to fly?
-    a) He thought an eagle might catch him
-    b) He thought his wings would not support him
-    c) He was afraid everyone would judge him
-    d) He thought his wings would break
-  --> Category 2(medium) | How to answer: Identify the seagull's main doubt, separate fear from pride, match the text
-  --> Source: Trusted Guide (SuccessCDs / Scribd - His First Flight)
+Q3. [Trusted Guide [3/60]] From which tree does the snow fall?
+    a) Maple
+    b) Pine
+    c) Oak
+    d) Hemlock
+  --> Category 1(comprehension) | How to answer: Check the tree named in the poem, separate native/other trees, verify hemlock
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q4. [Trusted Guide [4/10]] If he did not fly, what did his parents threaten him with?
-    a) Never talk to him
-    b) Disown him
-    c) Punish him
-    d) Let him starve on his ledge
-  --> Category 2(medium) | How to answer: Recall the parents' ultimatum on the ledge, compare options, pick the exact threat
-  --> Source: Trusted Guide (SuccessCDs / Scribd - His First Flight)
+Q4. [Trusted Guide [4/60]] What falls on the poet?
+    a) Rain
+    b) Flower petals
+    c) Dry leaves
+    d) A light dusting of snow
+  --> Category 1(comprehension) | How to answer: Locate what shakes down from the branch, eliminate distractors, match the phrase
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q5. [Trusted Guide [5/10]] Why did the young seagull's mother stop midway while offering him the piece of fish?
-    a) She was angry with him
-    b) She wanted to lure him into flying
-    c) She ran out of food
-    d) She wanted to fly back to the cliff
-  --> Category 2(medium) | How to answer: Connect hunger with motivation, rule out anger, verify the lure
-  --> Source: Trusted Guide (SuccessCDs / Scribd - His First Flight)
+Q5. [Trusted Guide [5/60]] What causes the snow to fall?
+    a) A strong wind
+    b) Heavy rain
+    c) The poet shakes the tree
+    d) The crow's movement
+  --> Category 2(medium) | How to answer: Identify the trigger of the action, rule out weather/poet causes, confirm the crow
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q6. [CBSE SQP [6/10]] How would you describe the screams of the gulls in the extract where the young gull first takes flight?
-    a) Bewilderment
-    b) Protection
-    c) Elation
-    d) Shock
-  --> Category 2(medium) | How to answer: Read the tone of the swooping family, match emotion words, choose the fitting noun
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - His First Flight Extract)
+Q6. [Trusted Guide [6/60]] What is the poet's mood at the beginning?
+    a) Joyful
+    b) Sad or regretful
+    c) Angry
+    d) Excited
+  --> Category 2(medium) | How to answer: Infer the starting state from "rued the day", contrast with the ending, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q7. [CBSE SQP [7/10]] Pick the most appropriate reason why the young gull felt dizzy during his first flight.
-    a) He was dizzy with excitement
-    b) He was flying for the first time
-    c) He was wary of heights
-    d) He had not eaten anything for a day
-  --> Category 1(comprehension) | How to answer: Locate the dizziness line, link it to novelty, avoid hunger distractors
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - His First Flight Extract)
+Q7. [Trusted Guide [7/60]] What effect does the incident have on the poet?
+    a) It worsens his mood
+    b) It frightens him
+    c) It makes him sleepy
+    d) It refreshes his mood
+  --> Category 2(medium) | How to answer: Track the emotional shift across both stanzas, eliminate negative effects, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q8. [CBSE SQP [8/10]] The line "he completely forgot that he had not always been able to fly" implies the ________
-    a) Desire of the young gull to leave his fears behind
-    b) Great confidence the young gull had in his skills
-    c) Naturalness of the act of flying for the young gull
-    d) Satisfaction and joy of flying together as a family
-  --> Category 3(hard) | How to answer: Interpret the shift from fear to instinct, test each paraphrase, select the core implication
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - His First Flight Extract)
+Q8. [Trusted Guide [8/60]] What does the poet feel has been saved?
+    a) Some part of his day
+    b) His reputation
+    c) His whole winter
+    d) His journey
+  --> Category 1(comprehension) | How to answer: Re-read the final line, avoid overgeneralizations, match the exact scope
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q9. [CBSE SQP [9/10]] Which of the following mirrors the use of the literary device in "shrieking shrilly"?
-    a) Sneeze silently
-    b) Sparkling saga
-    c) Singing soft
-    d) Slippery sloppily
-  --> Category 5(grammar/usage) | How to answer: Identify the initial consonant sound repetition, scan options for matching alliteration, confirm
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - His First Flight Extract)
+Q9. [Trusted Guide [9/60]] What is the central idea of the poem?
+    a) Winter is always unpleasant
+    b) Happiness depends on wealth
+    c) A small natural event can bring a positive change
+    d) Nature always causes harm
+  --> Category 3(hard) | How to answer: Synthesize the shift from gloom to relief, rule out extreme claims, pick the core idea
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q10. [CBSE SQP [10/10]] Which movement sequence correctly reflects the young gull's siblings flying around him?
-    a) Plunged headfirst, made darting movements, tilted wings, rose high
-    b) Tilted their wings, rose high, made darting movements, plunged headfirst
-    c) Made darting movements, tilted their wings, rose high, plunged headfirst
-    d) Rose high, plunged headfirst, made darting movements, tilted wings
-  --> Category 4(HOTS) | How to answer: Track the verbs in the extract order, compare sequences, match exact progression
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - His First Flight Extract)
+Q10. [Trusted Guide [10/60]] What does the crow traditionally suggest in many contexts?
+     a) Wealth
+     b) Beauty
+     c) Romance
+     d) A gloomy or negative association
+  --> Category 2(medium) | How to answer: Recall cultural symbolism of the crow, compare against the poem's contrast, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q11. [Trusted Guide [1/10]] What was the name of the aeroplane that the narrator was flying in "The Black Aeroplane"?
-    a) Airbus
-    b) Boeing
-    c) Dakota
-    d) Minnesota
-  --> Category 1(comprehension) | How to answer: Recall the aircraft model name, eliminate commercial jets, confirm Dakota
-  --> Source: Trusted Guide (Scribd - The Black Aeroplane MCQs)
+Q11. [Trusted Guide [11/60]] Why is the hemlock tree an interesting choice?
+     a) It is a fruit tree
+     b) It represents spring
+     c) Its gloomy/poisonous association contrasts with the positive result
+     d) It is tropical
+  --> Category 3(hard) | How to answer: Connect the tree's reputation to the reversal of mood, eliminate factual errors, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q12. [Trusted Guide [2/10]] How far was the narrator from Paris when he saw the storm clouds?
-    a) About 150 kilometres
-    b) About 100 kilometres
-    c) About 250 kilometres
-    d) About 200 kilometres
-  --> Category 1(comprehension) | How to answer: Check the distance stated before the storm, match the figure, pick the option
-  --> Source: Trusted Guide (SuccessCDs - The Black Aeroplane MCQs)
+Q12. [Trusted Guide [12/60]] What does "dust" in the title refer to?
+     a) Pollution
+     b) A light sprinkling
+     c) Ash
+     d) Dry soil
+  --> Category 5(grammar/usage) | How to answer: Read "dust" in context with "of snow", exclude literal dirt/ash, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q13. [Trusted Guide [3/10]] Which control station did the pilot contact on his way?
-    a) London Control
-    b) Berlin Control
-    c) Paris Control
-    d) Rome Control
-  --> Category 1(comprehension) | How to answer: Recall the radio call at the start of the flight, exclude other cities, verify
-  --> Source: Trusted Guide (SuccessCDs / Scribd - The Black Aeroplane)
+Q13. [Trusted Guide [13/60]] What does the snow symbolise?
+     a) A burden
+     b) A permanent loss
+     c) A refreshing change
+     d) A warning
+  --> Category 3(hard) | How to answer: Evaluate the metaphor of snow on the poet's heart, rule out negative symbols, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q14. [Trusted Guide [4/10]] Why did the pilot not turn the aeroplane back towards Paris?
-    a) He did not like Paris
-    b) He wanted to go on a holiday
-    c) He did not want to miss the English breakfast
-    d) He wanted to meet his family
-  --> Category 2(medium) | How to answer: Recall his internal monologue over the clouds, link desire to home breakfast, select
-  --> Source: Trusted Guide (SuccessCDs / Scribd - The Black Aeroplane)
+Q14. [Trusted Guide [14/60]] Which contrast is important?
+     a) River and mountain
+     b) City and village
+     c) Summer and winter
+     d) Dark crow and white snow
+  --> Category 2(medium) | How to answer: Match imagery directly present in the poem, discard absent settings, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q15. [Trusted Guide [5/10]] What risk did the narrator take in the storm?
-    a) Missing the breakfast he desired
-    b) Flying his old Dakota straight into the storm
-    c) Flying back to Paris
-    d) Taking no risk at all
-  --> Category 2(medium) | How to answer: Identify the decisive action taken, rule out inaction, confirm the storm entry
-  --> Source: Trusted Guide (SuccessCDs / Scribd - The Black Aeroplane)
+Q15. [Trusted Guide [15/60]] What is the tone at the end?
+     a) Sarcastic
+     b) Threatening
+     c) Hopeful and refreshed
+     d) Hopeless
+  --> Category 2(medium) | How to answer: Check the closing stanza's mood words, eliminate irony/gloom, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q16. [Trusted Guide [6/10]] Which of the pilot's instruments stopped working first inside the storm?
-    a) Both stopped together
-    b) Radio
-    c) Compass
-    d) Both were working
-  --> Category 1(comprehension) | How to answer: Recall the sequence of instrument failure, verify compass before radio, choose
-  --> Source: Trusted Guide (SuccessCDs / Scribd - The Black Aeroplane)
+Q16. [Trusted Guide [16/60]] How many lines are in the poem?
+     a) Six
+     b) Ten
+     c) Twelve
+     d) Eight
+  --> Category 1(comprehension) | How to answer: Count the total lines across both stanzas, match the number, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
 
-Q17. [Trusted Guide [7/10]] In the context of "The Black Aeroplane", what does the word "twisted" mean?
-    a) Dropped
-    b) Stopped
-    c) Turned
-    d) Fell
-  --> Category 5(grammar/usage) | How to answer: Infer meaning from the aircraft's motion in turbulence, match synonym, confirm
-  --> Source: Trusted Guide (Scribd - The Black Aeroplane MCQs)
+Q17. [Trusted Guide [17/60]] How many stanzas are there?
+     a) Two
+     b) One
+     c) Three
+     d) Four
+  --> Category 1(comprehension) | How to answer: Recall the stanza division of the poem, eliminate other counts, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
 
-Q18. [Trusted Guide [8/10]] Why did the narrator start to feel frightened again after entering the clouds?
-    a) His plane was low on fuel
-    b) His compass was lost
-    c) The plane's engine had malfunctioned
-    d) None of the above
-  --> Category 2(medium) | How to answer: Re-read the cockpit crisis details, distinguish fuel from instruments, select
-  --> Source: Trusted Guide (Scribd - The Black Aeroplane MCQs)
+Q18. [Trusted Guide [18/60]] What is the rhyme scheme?
+     a) ABAB CDCD
+     b) AABB CCDD
+     c) ABBA CDDC
+     d) ABC ABC
+  --> Category 5(grammar/usage) | How to answer: Map end sounds of lines 1-4 and 5-8, match alternating pattern, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
 
-Q19. [CBSE SQP [9/10]] Why is calling the aircraft "that old Dakota" significant in the storm extract?
-    a) Its antique value made it precious to the narrator
-    b) Its ability to negotiate the storm clouds was suspect
-    c) It did not have enough fuel to fly around the clouds
-    d) It was used strictly as a term of endearment
-  --> Category 3(hard) | How to answer: Weigh connotation against hazard, rule out collector value, match capability doubt
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - Black Aeroplane Extract)
+Q19. [Trusted Guide [19/60]] Which pair rhymes?
+     a) Tree and day
+     b) Crow and snow
+     c) Mood and saved
+     d) Heart and tree
+  --> Category 5(grammar/usage) | How to answer: Compare ending vowel/consonant sounds, test each pair, select the rhyme
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
 
-Q20. [CBSE SQP [10/10]] Why do you think the woman in the control centre laughed when asked about the other pilot?
-    a) She thought his question preposterous
-    b) She was relieved the narrator was safe
-    c) She found the narrator funny
-    d) She thought he was teasing her
-  --> Category 4(HOTS) | How to answer: Contrast radar reality with the narrator's claim, test tone choices, select the best fit
-  --> Source: CBSE SQP / BYJU'S (Two Stories about Flying - Black Aeroplane Extract)
+Q20. [Trusted Guide [20/60]] The poet's day had been:
+     a) Unpleasant or regretful
+     b) Successful
+     c) Perfect
+     d) A holiday
+  --> Category 1(comprehension) | How to answer: Recall the opening mood before the snowfall, exclude positive options, pick
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q21. [Trusted Guide [21/60]] What does the snowfall change?
+     a) Location
+     b) Appearance
+     c) Emotional outlook
+     d) Profession
+  --> Category 2(medium) | How to answer: Focus on the internal shift in "my heart", eliminate literal changes, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q22. [Trusted Guide [22/60]] What does the poem suggest about nature?
+     a) It is always dangerous
+     b) It can refresh the human mind
+     c) It is useful only in summer
+     d) It has no emotional effect
+  --> Category 2(medium) | How to answer: Connect the poet's relief to the natural trigger, discard absolutist claims, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q23. [Trusted Guide [23/60]] What is meant by having part of the day saved?
+     a) His mood improves and the day becomes less unpleasant
+     b) His whole life changes
+     c) He avoids work
+     d) He returns home
+  --> Category 3(hard) | How to answer: Paraphrase "saved some part of a day", rule out exaggeration, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q24. [Trusted Guide [24/60]] Which is NOT a major theme?
+     a) Change in perspective
+     b) Nature's healing influence
+     c) Material success
+     d) Unexpected joy
+  --> Category 4(HOTS) | How to answer: Check for the negative cue ("NOT"), match themes to the poem, isolate the odd one
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q25. [Trusted Guide [25/60]] What can be inferred about the poet before the snowfall?
+     a) He was content
+     b) He was excited
+     c) He was in a low mood
+     d) He was celebrating
+  --> Category 2(medium) | How to answer: Read backward from the saved mood, rule out upbeat states, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q26. [Trusted Guide [26/60]] What is the effect of the poem's short length?
+     a) It explains the tree's history
+     b) It focuses on one meaningful moment
+     c) It introduces many characters
+     d) It gives several plots
+  --> Category 4(HOTS) | How to answer: Link brevity to structural focus, eliminate narrative distractions, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q27. [Trusted Guide [27/60]] Which description best fits the style?
+     a) Complex narrative
+     b) Long dialogue
+     c) Humorous conversation
+     d) Simple language with deeper meaning
+  --> Category 3(hard) | How to answer: Evaluate diction versus symbolism, exclude genre mismatches, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q28. [Trusted Guide [28/60]] What does the poem encourage readers to appreciate?
+     a) Small everyday moments
+     b) Avoiding nature
+     c) Only major achievements
+     d) Material possessions
+  --> Category 3(hard) | How to answer: Identify the takeaway from the crow and snow, reject narrow options, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poem Content)
+
+Q29. [Trusted Guide [29/60]] Which device is used through the repeated initial 'h' sound in "Has given my heart"?
+     a) Onomatopoeia
+     b) Hyperbole
+     c) Alliteration
+     d) Assonance
+  --> Category 5(grammar/usage) | How to answer: Check initial consonant repetition, match definition of alliteration, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q30. [Trusted Guide [30/60]] Which device is used through the repeated initial 's' sound in "saved some part"?
+     a) Alliteration
+     b) Metaphor
+     c) Oxymoron
+     d) Personification
+  --> Category 5(grammar/usage) | How to answer: Verify starting 's' sounds in adjacent words, rule out figurative tropes, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q31. [Trusted Guide [31/60]] Repetition of initial consonant sounds in nearby words is:
+     a) Imagery
+     b) Alliteration
+     c) Assonance
+     d) Enjambment
+  --> Category 5(grammar/usage) | How to answer: Recall standard literary terminology, distinguish from vowel/line devices, pick
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q32. [Trusted Guide [32/60]] The continuation of a sentence from one poetic line to the next is:
+     a) Enjambment
+     b) Rhyme
+     c) Simile
+     d) Refrain
+  --> Category 5(grammar/usage) | How to answer: Match syntactic run-on across line breaks to the exact term, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q33. [Trusted Guide [33/60]] The rhyming of the final words of lines is called:
+     a) Internal rhyme
+     b) Blank verse
+     c) End rhyme
+     d) Free verse
+  --> Category 5(grammar/usage) | How to answer: Locate rhyme position at line endings, exclude meter/verse labels, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q34. [Trusted Guide [34/60]] Which poetic device is created by "crow" and "snow"?
+     a) Alliteration
+     b) Metaphor
+     c) Personification
+     d) End rhyme
+  --> Category 5(grammar/usage) | How to answer: Test the terminal sound match of both words, rule out non-rhyme devices, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q35. [Trusted Guide [35/60]] The phrase "dust of snow" creates a picture in the reader's mind. This is:
+     a) Visual imagery
+     b) Auditory imagery
+     c) Olfactory imagery
+     d) Gustatory imagery
+  --> Category 5(grammar/usage) | How to answer: Map the sensory channel to sight, discard sound/smell/taste, pick
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q36. [Trusted Guide [36/60]] The crow and hemlock tree may symbolise:
+     a) Wealth
+     b) Celebration
+     c) Gloom or negativity
+     d) Childhood
+  --> Category 3(hard) | How to answer: Recall traditional connotations of both motifs, match to gloom, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q37. [Trusted Guide [37/60]] The snow may symbolise:
+     a) Threat
+     b) Freshness and emotional renewal
+     c) A barrier
+     d) Permanent defeat
+  --> Category 3(hard) | How to answer: Connect the falling snow to the poet's revived mood, exclude negative tags, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q38. [Trusted Guide [38/60]] The contrast between gloomy images and a positive outcome highlights:
+     a) Urban life
+     b) Unexpected hope
+     c) Fear of birds
+     d) The danger of winter
+  --> Category 4(HOTS) | How to answer: Weigh juxtaposition against resolution, rule out literal distractors, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q39. [Trusted Guide [39/60]] Which device appeals to the sense of sight?
+     a) Auditory imagery
+     b) Olfactory imagery
+     c) Visual imagery
+     d) Gustatory imagery
+  --> Category 5(grammar/usage) | How to answer: Pair "sense of sight" with its adjective modifier, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q40. [Trusted Guide [40/60]] Which statement about personification is most accurate?
+     a) The crow is given human speech
+     b) There is no prominent, unmistakable personification
+     c) Snow is given a human voice
+     d) The tree is given human feelings
+  --> Category 4(HOTS) | How to answer: Audit the poem for human traits on non-humans, reject invented claims, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q41. [Trusted Guide [41/60]] Is there an explicit simile using "like" or "as" in the poem?
+     a) Yes, in the title
+     b) No explicit simile is used
+     c) Yes, in every line
+     d) Only in the last line
+  --> Category 1(comprehension) | How to answer: Scan the text for "like" or "as" comparisons, confirm absence, pick
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q42. [Trusted Guide [42/60]] The regular rhyme and rhythm mainly add:
+     a) Narrative complexity
+     b) Scientific accuracy
+     c) Dialogue
+     d) Musical quality
+  --> Category 2(medium) | How to answer: Link meter/rhyme to sound effect, rule out prose/science traits, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q43. [Trusted Guide [43/60]] "My heart" refers primarily to the poet's:
+     a) Physical strength only
+     b) Family history
+     c) Childhood
+     d) Emotional state
+  --> Category 2(medium) | How to answer: Interpret the metonymic/figurative usage in context, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q44. [Trusted Guide [44/60]] Which device makes the natural scene vivid?
+     a) Paradox
+     b) Euphemism
+     c) Imagery
+     d) Sarcasm
+  --> Category 5(grammar/usage) | How to answer: Connect sensory detail to vividness, exclude rhetorical irony devices, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q45. [Trusted Guide [45/60]] The two-stanza structure helps present:
+     a) Two unrelated seasons
+     b) The incident and its effect
+     c) Two speakers
+     d) A long story
+  --> Category 3(hard) | How to answer: Map stanza 1 (action) and stanza 2 (reaction), confirm structural purpose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q46. [Trusted Guide [46/60]] Simple diction means the language is:
+     a) Highly technical
+     b) Dialogue-based
+     c) Straightforward and accessible
+     d) Archaic and obscure
+  --> Category 5(grammar/usage) | How to answer: Define "simple diction", rule out technical or archaic choices, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q47. [Trusted Guide [47/60]] What is the effect of alliteration?
+     a) It creates a character
+     b) It adds sound pattern and emphasis
+     c) It explains the weather
+     d) It changes the speaker
+  --> Category 2(medium) | How to answer: Identify phonetic function in verse, eliminate plot/speaker changes, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q48. [Trusted Guide [48/60]] Which device is NOT a prominent feature of the poem?
+     a) End rhyme
+     b) Onomatopoeia
+     c) Imagery
+     d) Alliteration
+  --> Category 4(HOTS) | How to answer: Check for "NOT", verify rhyme/imagery/alliteration exist, pick onomatopoeia
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q49. [Trusted Guide [49/60]] Which statement distinguishes imagery from symbolism?
+     a) Imagery creates sensory pictures; symbolism gives deeper meaning
+     b) They are stanza forms
+     c) Imagery is rhyme; symbolism is metre
+     d) Both mean sound repetition
+  --> Category 4(HOTS) | How to answer: Contrast literal depiction with abstract representation, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q50. [Trusted Guide [50/60]] What is the effect of enjambment?
+     a) It creates dialogue
+     b) It lets the thought flow across lines
+     c) It stops the poem after each word
+     d) It removes rhythm
+  --> Category 2(medium) | How to answer: Connect run-on phrasing to continuity of thought, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q51. [Trusted Guide [51/60]] The poem's brief form mirrors:
+     a) The small, concentrated moment described
+     b) A long historical event
+     c) A complex argument
+     d) A dramatic conversation
+  --> Category 3(hard) | How to answer: Match form to subject scale, rule out expansive narratives, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q52. [Trusted Guide [52/60]] Which sound pattern is present when nearby words begin with the same consonant?
+     a) Alliteration
+     b) Assonance
+     c) Onomatopoeia
+     d) Refrain
+  --> Category 5(grammar/usage) | How to answer: Match initial consonant repetition to the exact term, pick
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q53. [Trusted Guide [53/60]] What does the gloomy setting make the positive change?
+     a) More striking
+     b) Less believable
+     c) Frightening
+     d) Unimportant
+  --> Category 2(medium) | How to answer: Assess contrast effect on reader impact, eliminate dismissive options, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q54. [Trusted Guide [54/60]] Which is the best interpretation of the title?
+     a) A small snowfall brings a meaningful emotional change
+     b) It names the bird
+     c) It refers to a festival
+     d) A severe snowstorm destroys a forest
+  --> Category 3(hard) | How to answer: Connect literal title to thematic payoff, discard mismatches, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q55. [Trusted Guide [55/60]] Which phrase best describes the poem's message?
+     a) Only major events matter
+     b) Happiness requires wealth
+     c) Nature should be avoided
+     d) Small moments can restore hope
+  --> Category 3(hard) | How to answer: Summarize the closing resolution, eliminate material/negative claims, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q56. [Trusted Guide [56/60]] What is the crow's role in the change?
+     a) It deliberately gives advice
+     b) It speaks to the poet
+     c) Its ordinary action accidentally triggers it
+     d) It attacks the poet
+  --> Category 2(medium) | How to answer: Distinguish unintentional action from agency/intent, verify
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q57. [Trusted Guide [57/60]] What does the hemlock tree add to the setting?
+     a) Luxury
+     b) A sombre atmosphere
+     c) A tropical scene
+     d) A festive mood
+  --> Category 2(medium) | How to answer: Recall the tree's tone contribution, rule out bright/festive options, choose
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q58. [Trusted Guide [58/60]] Which is the best inference about the poet after the incident?
+     a) He feels ill
+     b) He ignores nature
+     c) He becomes anxious
+     d) He feels more positive
+  --> Category 2(medium) | How to answer: Read the final line's emotional outcome, eliminate distress options, confirm
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q59. [Trusted Guide [59/60]] Which feature gives the poem a musical quality?
+     a) Dialogue
+     b) Long descriptions
+     c) Stage directions
+     d) Rhyme and rhythm
+  --> Category 1(comprehension) | How to answer: Link acoustic regularity to rhyme and rhythm, pick
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
+
+Q60. [Trusted Guide [60/60]] Which statement about personification should students remember?
+     a) Every nature poem uses it
+     b) The crow's movement is automatically personification
+     c) Snowfall is always personification
+     d) Do not label it unless a non-human thing is clearly given human qualities
+  --> Category 4(HOTS) | How to answer: Apply literary-analysis discipline, reject over-labeling fallacies, select
+  --> Source: Trusted Guide (Dust_of_Snow_Expanded_MCQs_Questions.pdf - Poetic Devices)
