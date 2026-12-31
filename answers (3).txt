@@ -1,0 +1,37 @@
+ANSWER KEY - CBSE CLASS 10 ENGLISH TEST (VELAMMAL VIDYALAYA, 100 QUESTIONS)
+Format: question_number => option
+==================================================================================
+ANSWER KEY:
+----------------------------------------------------------------------------------
+1 => b   2 => b   3 => a   4 => b   5 => a   6 => b   7 => a
+8 => b   9 => b   10 => b  11 => c  12 => a  13 => b  14 => b
+15 => a  16 => a  17 => c  18 => a  19 => b  20 => b  21 => d
+22 => d  23 => d  24 => b  25 => d  26 => c  27 => c  28 => b
+29 => a  30 => c  31 => b  32 => c  33 => b  34 => c  35 => b
+36 => a  37 => c  38 => a  39 => b  40 => c  41 => b  42 => a
+43 => b  44 => c  45 => a  46 => c  47 => a  48 => b  49 => c
+50 => a  51 => b  52 => b  53 => b  54 => a  55 => b  56 => c
+57 => a  58 => a  59 => b  60 => a  61 => b  62 => b  63 => b
+64 => a  65 => b  66 => b  67 => b  68 => b  69 => a  70 => a
+71 => b  72 => b  73 => b  74 => b  75 => a  76 => b  77 => b
+78 => b  79 => b  80 => a  81 => b  82 => a  83 => b  84 => a
+85 => b  86 => b  87 => b  88 => b  89 => a  90 => b  91 => b
+92 => a  93 => b  94 => b  95 => b  96 => b  97 => b  98 => b
+99 => c  100 => b
+==================================================================================
+Maximum Time for All 100 Questions: 150 minutes (2 hours 30 minutes)
+
+CATEGORY & SKILL SUMMARY:
+  - Category 1(comprehension): 34 questions
+  - Category 2(medium): 33 questions
+  - Category 3(hard): 25 questions
+  - Category 4(HOTS): 8 questions
+
+SOURCE BREAKDOWN:
+  - Velammal Vidyalaya question paper: 100 questions
+
+EXAM STRATEGY:
+  1. Take the 30 reading and data questions first: Read each passage once, then answer by locating the exact sentence; for the table and survey, compute from the numbers rather than estimating.
+  2. Treat grammar as rule-matching: Identify the rule being tested (subject-verb agreement, tense sequence, reported speech, passive) before reading the options.
+  3. Anchor literature answers in the extract: Recall the chapter's exact detail first, then check each option for completeness and tone (for example, who says a line, and why).
+  4. Use the remaining time for a second pass: Re-check every question you hesitated on and confirm that no option was mis-marked on your answer sheet.
